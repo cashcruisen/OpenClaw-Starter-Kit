@@ -1,0 +1,28 @@
+{
+  "updated": "2026-01-01T00:00:00Z",
+  "focus": "Example: Week 1 — Setup + Reliability",
+  "completed": [
+    "Example: Installed OpenClaw Gateway",
+    "Example: Set up Telegram delivery"
+  ],
+  "running": [
+    {
+      "id": "TASK-001",
+      "title": "Example: Configure compaction + heartbeat",
+      "status": "IN_PROGRESS",
+      "notes": "Keep critical state on disk before compaction."
+    }
+  ],
+  "next": [
+    {
+      "id": "TASK-002",
+      "title": "Example: Add weekly audit",
+      "status": "QUEUED"
+    }
+  ],
+  "metrics": {
+    "commits_today": 0,
+    "docs_updated_today": 0,
+    "scripts_updated_today": 0
+  }
+}
